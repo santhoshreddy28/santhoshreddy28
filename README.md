@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=0:000000,60:0b0220,100:1b0a4a&section=header" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=000000&section=header" width="100%" alt=""/>
 
 <img src="https://www.gitskins.com/api/section/hero?theme=neon&username=santhoshreddy28" width="100%" alt="Santhosh's GitHub profile"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Full-Stack+Developer;AI+%26+Cybersecurity+Explorer" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=00FF88&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Full-Stack+Developer;AI+%26+Cybersecurity+Explorer" alt="Typing animation"/>
 
 <br/>
 
@@ -79,9 +79,9 @@ I'm open to internships, collaboration and learning from people who build things
 <a href="mailto:gajjalasanthoshreddy@gmail.com">Email</a> ·
 <a href="https://www.linkedin.com/in/santhoshreddy25/">LinkedIn</a> ·
 <a href="https://leetcode.com/u/twc46MvLQy/">LeetCode</a> ·
-<a href="https://tryhackme.com/p/g.l.santhoshreddy">TryHackMe</a>
+<a href="https://tryhackme.com/p/g.l.santhoshreddy28">TryHackMe</a>
 </p>
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:1b0a4a,40:0b0220,100:000000&section=footer&reversal=true" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=000000&section=footer&reversal=true" width="100%" alt=""/>
